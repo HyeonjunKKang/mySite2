@@ -1,0 +1,111 @@
+.container {
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.top-title-h {
+  text-align: center;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.small-photo-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.photo-small-viewable {
+  width: 200px;
+  object-fit: cover;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  border: 1px solid black;
+  font-size: 0.8em;
+  table-layout: auto;
+}
+
+th,
+td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+
+.profile-table-pc {
+  display: none;
+}
+
+.education-table {
+  margin-top: 20px;
+}
+
+.licence-table {
+  margin-top: 20px;
+}
+
+.others-table {
+  margin-top: 20px;
+}
+
+.skills-table {
+  margin-top: 20px;
+}
+
+.introduce-h {
+  text-align: center;
+  font-size: 1.5em;
+  margin-bottom: 20px;
+}
+
+.introduce-table th,
+.introduce-table td {
+  text-align: left;
+}
+
+.introduce-table td {
+  line-height: 25px;
+}
+
+.photo {
+  width: 130px;
+  object-fit: cover;
+}
+
+/* Responsive Design (Commented Out) */
+
+@media screen and (min-width: 1024px) {
+  table {
+    font-size: 1.5em;
+  }
+
+  th {
+    white-space: nowrap;
+  }
+
+  .profile-table-mb {
+    display: none;
+  }
+
+  .profile-table-pc {
+    display: table;
+  }
+
+  .small-photo-div {
+    display: none;
+  }
+
+  .photo {
+    width: 210px;
+    object-fit: cover;
+  }
+}
