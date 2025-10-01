@@ -83,6 +83,12 @@ th {
   object-fit: cover;
 }
 
+.clock-div {
+  text-align: center;
+  font-size: 1em;
+  margin-top: 20px;
+}
+
 /* Responsive Design (Commented Out) */
 
 @media screen and (min-width: 650px) {
