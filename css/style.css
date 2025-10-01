@@ -1,5 +1,7 @@
 .container {
   width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
   font-family: Arial, sans-serif;
 }
 
@@ -17,7 +19,7 @@
 }
 
 .photo-small-viewable {
-  width: 200px;
+  width: 150px;
   object-fit: cover;
 }
 
@@ -83,7 +85,34 @@ th {
 
 /* Responsive Design (Commented Out) */
 
+@media screen and (min-width: 650px) {
+  .photo-small-viewable {
+    width: 250px;
+    object-fit: cover;
+  }
+
+  table {
+    font-size: 1.2em;
+  }
+
+  .introduce-table td {
+    line-height: 30px;
+  }
+
+  .top-title-h {
+    font-size: 2.5em;
+  }
+
+  .introduce-h {
+    font-size: 2em;
+  }
+}
+
 @media screen and (min-width: 1024px) {
+  .top-title-h {
+    font-size: 3.5em;
+  }
+
   table {
     font-size: 1.5em;
   }
@@ -107,5 +136,13 @@ th {
   .photo {
     width: 210px;
     object-fit: cover;
+  }
+
+  .introduce-table td {
+    line-height: 40px;
+  }
+
+  .introduce-h {
+    font-size: 3em;
   }
 }
